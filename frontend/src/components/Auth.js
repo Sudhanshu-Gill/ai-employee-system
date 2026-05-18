@@ -29,7 +29,7 @@ function Auth({ setIsLoggedIn }) {
             if (isLogin) {
 
                 const response = await axios.post(
-                    "http://localhost:5000/api/auth/login",
+                    "https://ai-employee-backend-tkw0.onrender.com/api/auth/login",
                     {
                         email: formData.email,
                         password: formData.password
@@ -48,7 +48,7 @@ function Auth({ setIsLoggedIn }) {
             } else {
 
                 const response = await axios.post(
-                    "http://localhost:5000/api/auth/signup",
+                    "https://ai-employee-backend-tkw0.onrender.com/api/auth/signup",
                     formData
                 );
 

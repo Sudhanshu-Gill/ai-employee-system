@@ -13,7 +13,7 @@ function EmployeeList({ refresh }) {
             const token = localStorage.getItem("token");
 
             const response = await axios.get(
-                "http://localhost:5000/api/employees",
+                "https://ai-employee-backend-tkw0.onrender.com/api/employees",
                 {
                     headers: {
                         Authorization: token
@@ -44,7 +44,7 @@ function EmployeeList({ refresh }) {
             const token = localStorage.getItem("token");
 
             await axios.delete(
-                `http://localhost:5000/api/employees/${id}`,
+                `https://ai-employee-backend-tkw0.onrender.com/api/employees/${id}`,
                 {
                     headers: {
                         Authorization: token

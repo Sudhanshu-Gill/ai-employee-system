@@ -30,7 +30,7 @@ function EmployeeForm({ refresh, setRefresh }) {
             const token = localStorage.getItem("token");
 
             const response = await axios.post(
-                "http://localhost:5000/api/employees",
+                "https://ai-employee-backend-tkw0.onrender.com/api/employees",
                 {
                     ...employee,
                     skills: employee.skills

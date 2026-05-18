@@ -27,7 +27,7 @@ function AIRecommendation() {
         try {
 
             const response = await axios.post(
-                "http://localhost:5000/api/ai/recommend",
+                "https://ai-employee-backend-tkw0.onrender.com/api/ai/recommend",
                 {
                     ...employee,
                     skills: employee.skills.split(",")

@@ -13,7 +13,7 @@ function SearchFilter() {
             const token = localStorage.getItem("token");
 
             const response = await axios.get(
-                `http://localhost:5000/api/employees/search?department=${department}`,
+                `https://ai-employee-backend-tkw0.onrender.com/api/employees/search?department=${department}`,
                 {
                     headers: {
                         Authorization: token
